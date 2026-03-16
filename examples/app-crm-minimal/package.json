@@ -4,13 +4,13 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "tsc && cross-env NODE_OPTIONS=--max_old_space_size=4096 refine build",
+    "build": "node init && tsc && cross-env NODE_OPTIONS=--max_old_space_size=4096 refine build",
     "codegen": "graphql-codegen",
-    "dev": "refine dev",
+    "dev": "node init && refine dev",
     "format": "prettier --write src",
     "lint": "eslint src --fix",
     "refine": "refine",
-    "start": "refine start"
+    "start": "node init && refine start"
   },
   "dependencies": {
     "@ant-design/cssinjs": "^1.17.2",

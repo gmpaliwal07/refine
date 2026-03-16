@@ -2,7 +2,7 @@
   "name": "@refinedev/kbar",
   "version": "2.0.1",
   "private": false,
-  "description": "“Refine kbar (cmd+k/ctrl+k), providing powerful keyboard shortcut utilities for enhanced navigation and functionality.",
+  "description": "\u201cRefine kbar (cmd+k/ctrl+k), providing powerful keyboard shortcut utilities for enhanced navigation and functionality.",
   "repository": {
     "type": "git",
     "url": "https://github.com/refinedev/refine.git",
@@ -32,8 +32,8 @@
   ],
   "scripts": {
     "attw": "attw --pack .",
-    "build": "tsup && node ../shared/generate-declarations.js",
-    "dev": "tsup --watch",
+    "build": "node init && tsup && node ../shared/generate-declarations.js",
+    "dev": "node init && tsup --watch",
     "prepare": "pnpm build",
     "publint": "publint --strict=true --level=suggestion",
     "test": "vitest --run",

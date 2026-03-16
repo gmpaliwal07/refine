@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "cross-env DISABLE_ESLINT_PLUGIN=true refine build",
-    "dev": "cross-env DISABLE_ESLINT_PLUGIN=true refine start",
+    "build": "node init && cross-env DISABLE_ESLINT_PLUGIN=true refine build",
+    "dev": "node init && cross-env DISABLE_ESLINT_PLUGIN=true refine start",
     "eject": "react-scripts eject",
     "refine": "refine",
     "test": "craco test"

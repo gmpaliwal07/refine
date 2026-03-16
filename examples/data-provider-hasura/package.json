@@ -4,11 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "tsc && refine build",
+    "build": "node init && tsc && refine build",
     "codegen": "graphql-codegen",
-    "dev": "refine dev",
+    "dev": "node init && refine dev",
     "refine": "refine",
-    "start": "refine start"
+    "start": "node init && refine start"
   },
   "browserslist": {
     "production": [
