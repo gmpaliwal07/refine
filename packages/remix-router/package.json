@@ -39,8 +39,8 @@
   ],
   "scripts": {
     "attw": "attw --pack .",
-    "build": "tsup && node ../shared/generate-declarations.js",
-    "dev": "tsup --watch",
+    "build": "node init && tsup && node ../shared/generate-declarations.js",
+    "dev": "node init && tsup --watch",
     "prepare": "pnpm build",
     "publint": "publint --strict=true --level=suggestion",
     "test": "vitest run --silent",

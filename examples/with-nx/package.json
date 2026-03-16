@@ -4,8 +4,8 @@
   "private": true,
   "license": "MIT",
   "scripts": {
-    "build": "nx build --nxBail --output-style stream",
-    "start": "nx start",
+    "build": "node init && nx build --nxBail --output-style stream",
+    "start": "node init && nx start",
     "test": "nx test"
   },
   "browserslist": {

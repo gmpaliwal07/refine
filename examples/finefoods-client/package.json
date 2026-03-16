@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "refine build && rimraf .next/cache",
-    "dev": "refine dev",
-    "start": "refine start"
+    "build": "node init && refine build && rimraf .next/cache",
+    "dev": "node init && refine dev",
+    "start": "node init && refine start"
   },
   "dependencies": {
     "@refinedev/cli": "^2.16.52",
