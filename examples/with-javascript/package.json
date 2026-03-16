@@ -4,10 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "refine build",
-    "dev": "refine dev",
+    "build": "node init && refine build",
+    "dev": "node init && refine dev",
     "refine": "refine",
-    "start": "refine start"
+    "start": "node init && refine start"
   },
   "browserslist": {
     "production": [

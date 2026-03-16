@@ -3,8 +3,8 @@
   "private": true,
   "scripts": {
     "bootstrap": "lerna bootstrap",
-    "build": "lerna run build",
-    "dev": "lerna run dev"
+    "build": "node init && lerna run build",
+    "dev": "node init && lerna run dev"
   },
   "devDependencies": {
     "@types/node": "^20",
