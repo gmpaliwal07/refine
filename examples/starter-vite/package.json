@@ -4,11 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "tsc && refine build",
-    "dev": "refine dev",
+    "build": "node init && tsc && refine build",
+    "dev": "node init && refine dev",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "refine": "refine",
-    "start": "refine start"
+    "start": "node init && refine start"
   },
   "dependencies": {
     "@refinedev/cli": "^2.16.52",

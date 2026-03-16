@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "craco build",
+    "build": "node init && craco build",
     "compile": "npx tailwindcss -i ./src/styles/styles.css -o ./public/styles/styles.css --watch",
     "eject": "react-scripts eject",
-    "start": "craco start",
+    "start": "node init && craco start",
     "test": "craco test"
   },
   "browserslist": {

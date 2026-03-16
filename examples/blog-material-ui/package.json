@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "refine build",
-    "dev": "refine dev",
+    "build": "node init && refine build",
+    "dev": "node init && refine dev",
     "eject": "react-scripts eject",
     "refine": "refine",
-    "start": "refine start",
+    "start": "node init && refine start",
     "test": "craco test"
   },
   "browserslist": {

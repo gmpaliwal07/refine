@@ -5,8 +5,8 @@
     "apps/*"
   ],
   "scripts": {
-    "build": "lerna run build",
-    "dev": "lerna run dev",
+    "build": "node init && lerna run build",
+    "dev": "node init && lerna run dev",
     "lerna": "lerna"
   },
   "devDependencies": {

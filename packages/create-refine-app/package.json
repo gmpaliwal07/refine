@@ -10,8 +10,8 @@
   "typings": "dist/index.d.ts",
   "bin": "./dist/index.js",
   "scripts": {
-    "build": "tsup && tsc --project tsconfig.declarations.json",
-    "dev": "tsup --watch",
+    "build": "node init && tsup && tsc --project tsconfig.declarations.json",
+    "dev": "node init && tsup --watch",
     "prepare": "pnpm build",
     "test": "vitest run --passWithNoTests",
     "types": "tsc --project tsconfig.declarations.json"
