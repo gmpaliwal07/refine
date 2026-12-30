@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node init && cross-env DISABLE_ESLINT_PLUGIN=true craco build",
+    "build": "cross-env DISABLE_ESLINT_PLUGIN=true craco build",
     "eject": "react-scripts eject",
-    "start": "node init && craco start",
+    "start": "craco start",
     "test": "craco test"
   },
   "browserslist": {

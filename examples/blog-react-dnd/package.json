@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node init && cross-env DISABLE_ESLINT_PLUGIN=true refine build",
-    "dev": "node init && refine dev",
+    "build": "cross-env DISABLE_ESLINT_PLUGIN=true refine build",
+    "dev": "refine dev",
     "eject": "react-scripts eject",
     "refine": "refine",
-    "start": "node init && refine start",
+    "start": "refine start",
     "test": "craco test"
   },
   "browserslist": {
