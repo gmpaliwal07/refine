@@ -11,6 +11,8 @@ build
 
 # misc
 .DS_Store
+.env
+.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -42,7 +44,3 @@ examples/**/package-lock.json
 
 # Local Netlify folder
 .netlify
-temp_auto_push.bat
-temp_interactive_push.bat
-branch_structure.json
-config.bat
